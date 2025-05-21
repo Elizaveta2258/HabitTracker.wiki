@@ -174,5 +174,5 @@ Visual Studio
 **6.	Прочее** 
 
 Не требуется.
-
-
+##Диаграмма вариантов использования
+![image](https://github.com/user-attachments/assets/cf9c0108-d70e-4ed4-8f77-4010fc4225da)
