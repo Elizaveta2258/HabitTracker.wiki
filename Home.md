@@ -178,4 +178,4 @@ Visual Studio
 Не требуется.
 
 ## Диаграмма вариантов использования
-![image](https://github.com/user-attachments/assets/08afb0b5-8cf0-41f0-8a28-e8c3cf8a3f87)
+![image](https://github.com/user-attachments/assets/00904a26-b641-42d3-84a7-656a58fbc4de)
