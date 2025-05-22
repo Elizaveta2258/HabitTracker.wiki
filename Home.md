@@ -179,3 +179,6 @@ Visual Studio
 
 ## Диаграмма вариантов использования
 ![image](https://github.com/user-attachments/assets/00904a26-b641-42d3-84a7-656a58fbc4de)
+
+## Диаграмма классов
+![image](https://github.com/user-attachments/assets/9dae88b6-3090-4f51-8487-c607dc195ee0)
