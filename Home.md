@@ -182,3 +182,6 @@ Visual Studio
 
 ## Диаграмма классов
 ![image](https://github.com/user-attachments/assets/9dae88b6-3090-4f51-8487-c607dc195ee0)
+
+## Диаграмма компонентов
+![image](https://github.com/user-attachments/assets/d9f3e66f-ba7f-47c5-a2fa-cf9193328f8c)
