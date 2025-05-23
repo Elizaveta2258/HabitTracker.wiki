@@ -184,4 +184,4 @@ Visual Studio
 ![image](https://github.com/user-attachments/assets/9dae88b6-3090-4f51-8487-c607dc195ee0)
 
 ## Диаграмма компонентов
-![image](https://github.com/user-attachments/assets/d9f3e66f-ba7f-47c5-a2fa-cf9193328f8c)
+![image](https://github.com/user-attachments/assets/f486d530-6d85-4ed8-839f-6f6a7368b550)
