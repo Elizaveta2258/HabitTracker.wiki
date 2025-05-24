@@ -178,10 +178,13 @@ Visual Studio
 Не требуется.
 
 ## Диаграмма вариантов использования
-![image](https://github.com/user-attachments/assets/00904a26-b641-42d3-84a7-656a58fbc4de)
+![image](https://github.com/user-attachments/assets/b6eb8ea5-c6ae-40ac-978c-0953b096a2bb)
 
 ## Диаграмма классов
 ![image](https://github.com/user-attachments/assets/9dae88b6-3090-4f51-8487-c607dc195ee0)
 
 ## Диаграмма компонентов
 ![image](https://github.com/user-attachments/assets/f486d530-6d85-4ed8-839f-6f6a7368b550)
+
+## Диаграмма последовательности
+![image](https://github.com/user-attachments/assets/8a3b35d0-9ad3-41ad-8e2b-33150f494a9c)
