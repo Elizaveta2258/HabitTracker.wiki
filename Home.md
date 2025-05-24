@@ -187,4 +187,4 @@ Visual Studio
 ![image](https://github.com/user-attachments/assets/f486d530-6d85-4ed8-839f-6f6a7368b550)
 
 ## Диаграмма последовательности
-![image](https://github.com/user-attachments/assets/8a3b35d0-9ad3-41ad-8e2b-33150f494a9c)
+![Диаграмма без названия drawio (5)](https://github.com/user-attachments/assets/fddd7ddf-0adc-458f-8297-211caf0f53f3)
