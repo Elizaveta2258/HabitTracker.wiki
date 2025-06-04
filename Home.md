@@ -198,12 +198,19 @@ Visual Studio
 ![image](https://github.com/user-attachments/assets/03cf29a2-bf4f-49ea-9dae-36a6f1941903)
 
 Тестовые пути
+
 Т1: 1-2-3-7
+
 Т2: 1-2-3-4-7
+
 Т3: 1-2-3-4-3-7
+
 Т4: 1-2-3-5-7
+
 Т5: 1-2-3-5-3-7
+
 Т6: 1-2-3-5-6-7
+
 Т7: 1-2-3-5-6-5-7
 
 ![image](https://github.com/user-attachments/assets/6cd2983e-6b30-4030-a0aa-e2ac00e6b2a6)
