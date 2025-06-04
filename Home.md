@@ -195,7 +195,7 @@ Visual Studio
 ![image](https://github.com/user-attachments/assets/c399b543-bca7-4f59-b664-7866acee8aba)
 
 ## Интеграционное тестирование 
-![image](https://github.com/user-attachments/assets/03cf29a2-bf4f-49ea-9dae-36a6f1941903)
+![Диаграмма без названия drawio (8](https://github.com/user-attachments/assets/6a424869-e8d2-4d83-bed3-1ba62422389b)
 
 Тестовые пути
 
