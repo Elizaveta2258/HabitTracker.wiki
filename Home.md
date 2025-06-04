@@ -188,3 +188,25 @@ Visual Studio
 
 ## Диаграмма последовательности
 ![Диаграмма без названия drawio (5)](https://github.com/user-attachments/assets/fddd7ddf-0adc-458f-8297-211caf0f53f3)
+
+## Модульное тестирование
+![image](https://github.com/user-attachments/assets/2b7ef0fa-df12-49d4-9cb0-9728ceaad5c7)
+
+![image](https://github.com/user-attachments/assets/c399b543-bca7-4f59-b664-7866acee8aba)
+
+## Интеграционное тестирование 
+![image](https://github.com/user-attachments/assets/03cf29a2-bf4f-49ea-9dae-36a6f1941903)
+
+Тестовые пути
+Т1: 1-2-3-7
+Т2: 1-2-3-4-7
+Т3: 1-2-3-4-3-7
+Т4: 1-2-3-5-7
+Т5: 1-2-3-5-3-7
+Т6: 1-2-3-5-6-7
+Т7: 1-2-3-5-6-5-7
+
+![image](https://github.com/user-attachments/assets/6cd2983e-6b30-4030-a0aa-e2ac00e6b2a6)
+
+![image](https://github.com/user-attachments/assets/f349ff65-c1a0-44f1-bfc2-9ff7fb6694cf)
+
