@@ -213,6 +213,8 @@ Visual Studio
 
 Т7: 1-2-3-5-6-5-7
 
+Т8: 1-2-7
+
 ![image](https://github.com/user-attachments/assets/6cd2983e-6b30-4030-a0aa-e2ac00e6b2a6)
 
 ![image](https://github.com/user-attachments/assets/f349ff65-c1a0-44f1-bfc2-9ff7fb6694cf)
