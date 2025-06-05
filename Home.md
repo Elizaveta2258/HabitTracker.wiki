@@ -219,3 +219,4 @@ Visual Studio
 
 ![image](https://github.com/user-attachments/assets/f349ff65-c1a0-44f1-bfc2-9ff7fb6694cf)
 
+## [Руководство пользователя.docx](https://github.com/user-attachments/files/20603739/default.docx)
