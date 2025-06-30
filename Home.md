@@ -53,7 +53,26 @@
 
 ## Диаграмма последовательности
 ![Диаграмма без названия drawio (5)](https://github.com/user-attachments/assets/fddd7ddf-0adc-458f-8297-211caf0f53f3)
+## Окна
+![image](https://github.com/user-attachments/assets/aab306c4-c01b-41e3-9365-0680c6995acb)
 
+Окно регистрации/авторизации
+
+![image](https://github.com/user-attachments/assets/6afa6343-a877-40f5-89af-94687c89051b)
+
+Окно добавления привычки
+
+![image](https://github.com/user-attachments/assets/d9db9e26-e9ee-4bb3-ade2-63461549589c)
+
+Окно отметки привычки
+
+![image](https://github.com/user-attachments/assets/c64233c8-d704-4cf5-afec-02e68e768dbf)
+
+Окно выбора промежутка
+
+![image](https://github.com/user-attachments/assets/1fc8e6f1-4645-4187-bbf5-d3b707d27093)
+
+Окно графика
 ## Модульное тестирование
 ![image](https://github.com/user-attachments/assets/2b7ef0fa-df12-49d4-9cb0-9728ceaad5c7)
 
@@ -83,6 +102,10 @@
 ![image](https://github.com/user-attachments/assets/6cd2983e-6b30-4030-a0aa-e2ac00e6b2a6)
 
 ![image](https://github.com/user-attachments/assets/f349ff65-c1a0-44f1-bfc2-9ff7fb6694cf)
+## Системное тестирование
+![image](https://github.com/user-attachments/assets/dd39a640-8d5b-405d-82c1-d34d27dfeffe)
+
+![image](https://github.com/user-attachments/assets/b8087758-620d-4514-9a12-419419a36c0b)
 
 ## Руководство пользователя
 [Руководство пользователя.docx](https://github.com/user-attachments/files/20603739/default.docx)
